@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikar Invest Widget</title>
+  <style>
+    /* Sørger for at siden fylder hele skærmen */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* Iframe til baggrunden */
+    #background-site {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      z-index: 1;
+    }
+
+    /* Widget container ovenpå */
+    #widget-container {
+      position: relative;
+      z-index: 2; /* Sørger for at widget ligger over iframen */
+    }
+  </style>
+</head>
+<body>
+  <!-- Baggrund: hele Vikar Invest siden -->
+  <iframe id="background-site" src="https://vikarinvest.dk/" frameborder="0"></iframe>
+
+  <!-- Din widget ovenpå -->
+  <div id="widget-container">
+    <script src="https://buildmyagent.io/widget/68b32821f632c654b32c0b61/widget.js?widgetId=68b32821f632c654b32c0b61"></script>
+  </div>
+</body>
+</html>
